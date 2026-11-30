@@ -4,6 +4,17 @@ import Button from "@/_components/Button";
 import Reveal from "@/_components/Reveal";
 import { RiArrowRightLine } from "react-icons/ri";
 
+// Hardcoded on purpose — copied from Good News articles and outreach projects.
+// First photo fills the large 2×2 tile of the mosaic.
+const GOOD_NEWS_PHOTOS = [
+  { src: "/img/good-news/christmas-2025-children.jpg", alt: "Children gathered at the 2025 Christmas outreach" },
+  { src: "/img/good-news/christmas-2025-selfie.jpg", alt: "A volunteer with children at the 2025 Christmas outreach" },
+  { src: "/img/good-news/christmas-2021-gathering.jpg", alt: "Women gathered at the 2021 Christmas outreach" },
+  { src: "/img/good-news/easter-2026-supplies.jpg", alt: "Food and supplies delivered for the 2026 Easter orphanage outreach" },
+  { src: "/img/good-news/christmas-2023-supplies.jpg", alt: "Food supplies prepared for the 2023 Ogun State Christmas outreach" },
+  { src: "/img/good-news/christmas-2025-rice.jpg", alt: "Bags of rice for the 2025 Christmas outreach" },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -112,8 +123,18 @@ export default function HomePage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
         <section className="flex flex-col md:flex-row-reverse" aria-labelledby="good-news-heading">
 
-          <Reveal variant="fadeRight" className="relative h-72 w-full md:h-auto md:min-h-120 md:w-1/2 rounded-sm overflow-hidden">
-            <img src={'/img/little-girls.png'} alt="Crossover Global ministry" className="h-full w-full object-cover" />
+          <Reveal variant="fadeRight" className="relative aspect-square w-full md:aspect-auto md:min-h-120 md:w-1/2 rounded-sm overflow-hidden">
+            <div className="absolute inset-0 grid grid-cols-3 grid-rows-3 gap-1.5">
+              {GOOD_NEWS_PHOTOS.map(({ src, alt }, i) => (
+                <img
+                  key={src}
+                  src={src}
+                  alt={alt}
+                  loading="lazy"
+                  className={`h-full w-full object-cover rounded-sm ${i === 0 ? "col-span-2 row-span-2" : ""}`}
+                />
+              ))}
+            </div>
           </Reveal>
 
           <div className="flex w-full flex-col justify-center gap-5 bg-surface px-8 py-14 md:w-1/2 md:px-16 md:py-20">
