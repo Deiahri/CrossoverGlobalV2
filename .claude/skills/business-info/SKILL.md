@@ -24,6 +24,14 @@ Do not invent, assume, or extrapolate beyond what is listed here.
 
 ---
 
+## Social Media
+
+| Platform | URL                                          | Source                                  |
+|----------|----------------------------------------------|-----------------------------------------|
+| YouTube  | https://www.youtube.com/@crossoverglobal478  | Provided by site owner, 2026-11-30      |
+
+---
+
 ## Mission
 
 > "To provide life assistance to those of our brothers and sisters who need it."
@@ -51,7 +59,7 @@ The following fields were not found on the website as of 2026-02-24:
 - Leadership / team names
 - Founding date
 - Headquarters location (Texas implied via sponsor, unconfirmed)
-- Social media accounts
+- Social media accounts other than YouTube
 
 These must be confirmed from a primary source before being added here.
 
@@ -59,6 +67,6 @@ These must be confirmed from a primary source before being added here.
 
 ## Validation
 
-- All facts above sourced from crossoverglobal.org and crossoverglobal.org/about
+- All facts above sourced from crossoverglobal.org and crossoverglobal.org/about, except where a row cites another source
 - Do not add facts without a cited source and re-fetch date
 - If site content changes, re-fetch and update this file

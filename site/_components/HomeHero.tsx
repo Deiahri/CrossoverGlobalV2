@@ -29,22 +29,23 @@ export default function HomeHero() {
       className="relative flex min-h-[95vh] items-center justify-center overflow-hidden bg-brand-950"
       aria-label="Mission hero"
     >
-      {/* Background gradient texture */}
-      <div
-        className="absolute inset-0 opacity-30"
-        style={{
-          background:
-            'radial-gradient(ellipse 80% 60% at 50% 20%, var(--brand-700) 0%, transparent 70%), radial-gradient(ellipse 60% 80% at 80% 70%, var(--brand-900) 0%, transparent 60%)',
-        }}
+      {/* Background photo */}
+      <img
+        src="/img/hero-school-boys.jpg"
+        alt=""
         aria-hidden
+        className="absolute inset-0 h-full w-full object-cover"
+        style={{ objectPosition: 'center 35%' }}
+        fetchPriority="high"
       />
 
-      {/* Subtle cross-hatch texture overlay */}
+      {/* Navy overlay — keeps headline legible over the photo */}
+      <div className="absolute inset-0 bg-brand-950/70" aria-hidden />
       <div
-        className="absolute inset-0 opacity-5"
+        className="absolute inset-0"
         style={{
-          backgroundImage:
-            'repeating-linear-gradient(0deg, transparent, transparent 2.5rem, var(--brand-400) 2.5rem, var(--brand-400) calc(2.5rem + 0.0625rem)), repeating-linear-gradient(90deg, transparent, transparent 2.5rem, var(--brand-400) 2.5rem, var(--brand-400) calc(2.5rem + 0.0625rem))',
+          background:
+            'linear-gradient(to bottom, color-mix(in srgb, var(--brand-950) 30%, transparent) 0%, transparent 40%, color-mix(in srgb, var(--brand-950) 60%, transparent) 100%)',
         }}
         aria-hidden
       />

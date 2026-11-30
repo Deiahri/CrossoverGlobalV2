@@ -39,15 +39,6 @@ export default function NotFoundView() {
         aria-hidden
       />
 
-      {/* Grid texture */}
-      <div
-        className="absolute inset-0 opacity-5"
-        style={{
-          backgroundImage:
-            'repeating-linear-gradient(0deg, transparent, transparent 2.5rem, var(--brand-400) 2.5rem, var(--brand-400) calc(2.5rem + 0.0625rem)), repeating-linear-gradient(90deg, transparent, transparent 2.5rem, var(--brand-400) 2.5rem, var(--brand-400) calc(2.5rem + 0.0625rem))',
-        }}
-        aria-hidden
-      />
 
       <div className="relative z-10 mx-auto max-w-2xl px-6 py-24 text-center text-white">
         {/* 404 label */}

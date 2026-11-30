@@ -14,7 +14,7 @@ export default function HomePage() {
         <section className="flex flex-col md:flex-row" aria-labelledby="about-heading">
 
           <Reveal variant="fadeLeft" className="relative h-72 w-full md:h-auto md:min-h-120 md:w-1/2 rounded-sm overflow-hidden">
-            <img src={'/img/school-boys-2.jpg'} alt="Crossover Global ministry" className="h-full w-full object-cover" />
+            <img src={'/img/independent-widows.jpg'} alt="Crossover Global ministry" className="h-full w-full object-cover" />
           </Reveal>
 
           <div className="flex w-full flex-col justify-center gap-5 px-8 py-14 md:w-1/2 md:px-16 md:py-20">
@@ -113,7 +113,7 @@ export default function HomePage() {
         <section className="flex flex-col md:flex-row-reverse" aria-labelledby="good-news-heading">
 
           <Reveal variant="fadeRight" className="relative h-72 w-full md:h-auto md:min-h-120 md:w-1/2 rounded-sm overflow-hidden">
-            <img src={'/img/independent-widows.jpg'} alt="Crossover Global ministry" className="h-full w-full object-cover" />
+            <img src={'/img/little-girls.png'} alt="Crossover Global ministry" className="h-full w-full object-cover" />
           </Reveal>
 
           <div className="flex w-full flex-col justify-center gap-5 bg-surface px-8 py-14 md:w-1/2 md:px-16 md:py-20">
