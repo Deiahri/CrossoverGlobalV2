@@ -38,6 +38,7 @@ export const metadata: Metadata = {
   other: {
     'msapplication-TileColor': '#ffffff',
     'msapplication-TileImage': '/favi/ms-icon-144x144.png',
+    'msapplication-config': '/favi/browserconfig.xml',
   },
 };
 
