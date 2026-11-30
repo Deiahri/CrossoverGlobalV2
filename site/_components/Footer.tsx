@@ -120,7 +120,7 @@ export default function Footer() {
                 EIN: <span className="font-mono text-brand-100">81-3269633</span>
               </p>
               <a
-                href="https://www.charitynavigator.org"
+                href="https://www.charitynavigator.org/ein/813269633"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-brand-300 hover:text-white transition-colors text-xs mt-1"

@@ -29,6 +29,7 @@ Do not invent, assume, or extrapolate beyond what is listed here.
 | Platform | URL                                          | Source                                  |
 |----------|----------------------------------------------|-----------------------------------------|
 | YouTube  | https://www.youtube.com/@crossoverglobal478  | Provided by site owner, 2026-11-30      |
+| Charity Navigator | https://www.charitynavigator.org/ein/813269633 | Confirmed by site owner, 2026-11-30 |
 
 ---
 
